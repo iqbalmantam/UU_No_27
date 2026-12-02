@@ -1,0 +1,162 @@
+[
+ {
+  "g": "Kontrak & masa percobaan",
+  "q": "Berapa lama maksimal kontrak (PKWT) dan berapa kali boleh diperpanjang?",
+  "a": "Perjanjian Kerja waktu tertentu paling lama 2 (dua) tahun dan hanya dapat diperpanjang 2 (dua) kali, masing-masing paling lama 1 (satu) tahun. Pemberi Kerja wajib memberitahu Pekerja/Buruh secara tertulis tentang rencana perpanjangan paling lambat 7 (tujuh) hari sebelum perjanjian berakhir. Jika perjanjian tidak dibuat tertulis, demi hukum menjadi Perjanjian Kerja waktu tidak tertentu.",
+  "refs": [
+   "82",
+   "85"
+  ]
+ },
+ {
+  "g": "Kontrak & masa percobaan",
+  "q": "Pekerjaan apa saja yang boleh memakai kontrak waktu tertentu?",
+  "a": "Hanya pekerjaan yang sekali selesai atau sementara sifatnya, yang diperkirakan selesai paling lama 2 (dua) tahun, bersifat musiman, berhubungan dengan produk atau kegiatan baru yang masih percobaan, atau bersifat tidak tetap. Tidak boleh untuk pekerjaan yang bersifat tetap. Perjanjian wajib dicatatkan paling lambat 3 (tiga) hari kerja sejak ditandatangani; yang tidak memenuhi syarat demi hukum menjadi Perjanjian Kerja waktu tidak tertentu.",
+  "refs": [
+   "87"
+  ]
+ },
+ {
+  "g": "Kontrak & masa percobaan",
+  "q": "Apa hak karyawan kontrak ketika kontraknya berakhir?",
+  "a": "Pemberi Kerja wajib memberikan uang kompensasi sesuai masa kerja Pekerja/Buruh di Perusahaan; ketentuan lebih lanjut diatur dalam Peraturan Pemerintah. Pemberi Kerja yang tidak memberikannya dikenai sanksi administratif. Pihak yang mengakhiri hubungan kerja sebelum jangka waktu berakhir wajib membayar ganti rugi sebesar Upah sampai batas waktu berakhirnya perjanjian.",
+  "refs": [
+   "88",
+   "89",
+   "90"
+  ]
+ },
+ {
+  "g": "Kontrak & masa percobaan",
+  "q": "Bolehkah ada masa percobaan, dan berapa lama?",
+  "a": "Perjanjian Kerja waktu tertentu tidak dapat mensyaratkan masa percobaan; jika tetap disyaratkan, batal demi hukum dan masa kerja tetap dihitung. Pada Perjanjian Kerja waktu tidak tertentu, masa percobaan paling lama 3 (tiga) bulan, dengan Upah paling sedikit 75% dari Upah jabatan dan tidak di bawah Upah minimum. Syaratnya harus tertulis; jika tidak, dianggap tidak ada.",
+  "refs": [
+   "86",
+   "92"
+  ]
+ },
+ {
+  "g": "Waktu kerja, lembur & cuti",
+  "q": "Berapa upah lembur dan apa batas jam lembur?",
+  "a": "Lembur harus ada persetujuan Pekerja/Buruh dan perintah tertulis dan/atau melalui media digital, paling lama 4 (empat) jam sehari dan 18 (delapan belas) jam seminggu. Di hari kerja: jam pertama 1,5 (satu koma lima) kali Upah sejam, jam berikutnya 2 (dua) kali. Upah sejam = Upah pokok dan tunjangan tetap dibagi 173. Pada hari istirahat mingguan atau libur resmi tarifnya bertingkat (Pasal 125). Gunakan tab Kalkulator untuk simulasi.",
+  "refs": [
+   "116",
+   "125"
+  ],
+  "tool": "kalkulator"
+ },
+ {
+  "g": "Waktu kerja, lembur & cuti",
+  "q": "Berapa jam kerja normal, dan berapa cuti dan istirahat yang wajib diberikan?",
+  "a": "Waktu kerja: 7 (tujuh) jam sehari dan 40 (empat puluh) jam seminggu untuk 6 (enam) hari kerja, atau 8 (delapan) jam sehari dan 40 jam seminggu untuk 5 (lima) hari kerja. Istirahat paling sedikit setengah jam setelah bekerja 4 (empat) jam terus-menerus; istirahat mingguan 1 (satu) hari untuk 6 hari kerja atau 2 (dua) hari untuk 5 hari kerja; istirahat panjang 30 (tiga puluh) hari kalender setelah bekerja berturut-turut 5 (lima) tahun atau kelipatannya; cuti tahunan paling sedikit 12 (dua belas) hari kerja setelah bekerja 12 bulan terus-menerus. Cuti bersama tidak mengurangi cuti tahunan.",
+  "refs": [
+   "115",
+   "118"
+  ]
+ },
+ {
+  "g": "Waktu kerja, lembur & cuti",
+  "q": "Berapa lama cuti melahirkan, keguguran, haid, dan pendampingan istri?",
+  "a": "Cuti melahirkan paling singkat 3 (tiga) bulan pertama, dapat diperpanjang paling lama 3 (tiga) bulan berikutnya jika ada kondisi khusus dengan surat keterangan dokter. Keguguran berhak istirahat 1,5 (satu koma lima) bulan atau sesuai surat keterangan. Pekerja/Buruh perempuan yang sakit saat haid dan memberitahu Pemberi Kerja tidak wajib bekerja paling lama 2 (dua) hari. Cuti pendampingan istri saat persalinan 2 (dua) hari, dapat ditambah paling lama 3 (tiga) hari berikutnya atau sesuai kesepakatan.",
+  "refs": [
+   "120",
+   "121",
+   "124"
+  ]
+ },
+ {
+  "g": "PHK & pesangon",
+  "q": "Berapa pesangon, penghargaan masa kerja, dan penggantian hak kalau di-PHK?",
+  "a": "Ketiganya dihitung dengan tabel Pasal 232 (berdasarkan masa kerja) dikalikan faktor pengali yang berbeda untuk tiap alasan PHK (Pasal 236 sampai Pasal 249). Dasar perhitungan adalah Upah pokok ditambah tunjangan tetap (Pasal 234). Gunakan tab Kalkulator untuk simulasi per alasan PHK.",
+  "refs": [
+   "232",
+   "234"
+  ],
+  "tool": "kalkulator"
+ },
+ {
+  "g": "PHK & pesangon",
+  "q": "Bagaimana aturan karyawan mengundurkan diri, dan apa haknya?",
+  "a": "Syaratnya: mengajukan permohonan tertulis paling lambat 30 (tiga puluh) hari sebelum tanggal mulai pengunduran diri, tidak terikat ikatan dinas, dan tetap melaksanakan kewajibannya sampai tanggal itu. Haknya: uang penggantian hak dan uang pisah. Uang pisah paling sedikit 1 (satu) bulan Upah jika Perusahaan tidak mengatur besarannya; jika aturan Perusahaan lebih baik, yang berlaku aturan itu. PHK karena pengunduran diri dilakukan tanpa penetapan lembaga penyelesaian Perselisihan Hubungan Industrial.",
+  "refs": [
+   "231",
+   "233",
+   "242"
+  ]
+ },
+ {
+  "g": "PHK & pesangon",
+  "q": "Karyawan mangkir berhari-hari, apakah bisa di-PHK?",
+  "a": "Pekerja/Buruh yang mangkir 5 (lima) hari kerja atau lebih berturut-turut tanpa keterangan tertulis yang dilengkapi bukti sah, dan telah dipanggil Pengusaha 2 (dua) kali secara patut dan tertulis, dapat diputus hubungan kerjanya karena dikualifikasikan mengundurkan diri. Keterangan dan bukti harus diserahkan paling lambat pada hari pertama masuk kerja. Haknya: uang penggantian hak dan uang pisah.",
+  "refs": [
+   "231",
+   "243"
+  ]
+ },
+ {
+  "g": "PHK & pesangon",
+  "q": "Karyawan melanggar aturan dan sudah diberi surat peringatan. Apa hak pesangonnya?",
+  "a": "PHK karena pelanggaran mensyaratkan surat peringatan pertama, kedua, dan ketiga secara berturut-turut, masing-masing berlaku paling lama 6 (enam) bulan kecuali ditetapkan lain dalam Perjanjian Kerja, Peraturan Perusahaan, atau Perjanjian Kerja Bersama. Haknya: uang pesangon 1 (satu) kali, uang penghargaan masa kerja 1 (satu) kali, dan uang penggantian hak.",
+  "refs": [
+   "231",
+   "244"
+  ]
+ },
+ {
+  "g": "PHK & pesangon",
+  "q": "Jika karyawan ditahan pihak berwajib, apakah Upah tetap dibayar?",
+  "a": "Pemberi Kerja tidak wajib membayar Upah, tetapi wajib memberi bantuan kepada keluarga yang menjadi tanggungannya: 25% dari Upah untuk 1 (satu) tanggungan, 35% untuk 2 (dua), 45% untuk 3 (tiga), dan 50% untuk 4 (empat) tanggungan atau lebih, paling lama 6 (enam) bulan sejak hari pertama ditahan. Jika pengadilan memutuskan sebelum 6 bulan berakhir dan Pekerja/Buruh dinyatakan tidak bersalah, Pemberi Kerja wajib mempekerjakannya kembali.",
+  "refs": [
+   "245"
+  ]
+ },
+ {
+  "g": "Upah",
+  "q": "Apakah Upah minimum berlaku untuk karyawan baru dan usaha kecil?",
+  "a": "Upah minimum berlaku bagi Pekerja/Buruh dengan masa kerja kurang dari 1 (satu) tahun, dan Pengusaha dilarang membayar lebih rendah. Ketentuan Upah minimum dikecualikan bagi usaha mikro dan kecil: Upahnya ditetapkan berdasarkan kesepakatan, paling rendah 50% dari Upah minimum yang berlaku.",
+  "refs": [
+   "140",
+   "144"
+  ]
+ },
+ {
+  "g": "Kewajiban Perusahaan",
+  "q": "Apakah Perusahaan wajib membuat Peraturan Perusahaan?",
+  "a": "Pengusaha yang mempekerjakan Pekerja/Buruh paling sedikit 10 (sepuluh) orang wajib membuat Peraturan Perusahaan. Kewajiban ini tidak berlaku bagi Perusahaan yang telah memiliki Perjanjian Kerja Bersama. Yang tidak membuatnya dikenai sanksi administratif: peringatan tertulis, denda administratif, dan/atau pembatasan kegiatan usaha.",
+  "refs": [
+   "175",
+   "176"
+  ]
+ },
+ {
+  "g": "Kewajiban Perusahaan",
+  "q": "Pekerjaan apa yang boleh dialihdayakan (outsourcing)?",
+  "a": "Hanya kegiatan jasa penunjang yang tidak berhubungan langsung dengan proses produksi, yaitu kebersihan, penyediaan makanan, tenaga pengaman atau satuan pengamanan, dan angkutan bagi Pekerja/Buruh (ada ketentuan khusus untuk pertambangan, perminyakan, dan BUMN). Jika Pekerja/Buruh alih daya dipakai untuk kegiatan yang berhubungan langsung dengan proses produksi, demi hukum hubungan kerjanya beralih ke Perusahaan pemberi pekerjaan. Perusahaan alih daya wajib berbentuk perseroan terbatas dan berizin, dan dilarang memotong atau mengurangi hak normatif.",
+  "refs": [
+   "95",
+   "96",
+   "97",
+   "98",
+   "99"
+  ]
+ },
+ {
+  "g": "Hubungan industrial",
+  "q": "Kapan mogok kerja dianggap sah?",
+  "a": "Mogok Kerja adalah hak dasar Pekerja/Buruh dan Serikat Pekerja/Serikat Buruh, dilakukan secara sah, tertib, dan damai akibat gagalnya perundingan, yaitu karena Pengusaha tidak mau melakukan perundingan bipartit, dan/atau perundingan bipartit gagal mencapai kesepakatan setelah 3 (tiga) kali berunding dalam waktu yang telah disepakati atau 30 (tiga puluh) hari kerja.",
+  "refs": [
+   "211"
+  ]
+ },
+ {
+  "g": "Pekerja anak",
+  "q": "Bolehkah mempekerjakan Anak?",
+  "a": "Anak (belum berusia 18 tahun) paling sedikit berusia 14 (empat belas) tahun dapat bekerja di tempat kerja yang menjadi bagian kurikulum pendidikan atau pelatihan yang disahkan pejabat berwenang. Anak juga dapat bekerja untuk mengembangkan bakat dan minatnya dengan batas waktu kerja paling lama 3 (tiga) jam per Hari dan 12 (dua belas) jam per Minggu. Mempekerjakan Anak pada bentuk pekerjaan terburuk dilarang.",
+  "refs": [
+   "1",
+   "108",
+   "109",
+   "112"
+  ]
+ }
+]

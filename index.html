@@ -24,15 +24,17 @@
 <div class="fb" id="fb" hidden><span id="fc" aria-live="polite"></span><button class="tb" id="fp" type="button">Sebelumnya</button><button class="tb" id="fn" type="button">Berikutnya</button></div>
 <select id="bab" aria-label="Pilih BAB"><option value="">Semua BAB</option></select>
 <input class="go" id="go" type="text" inputmode="numeric" aria-label="Lompat ke nomor pasal" placeholder="Ke pasal…"></div>
-<div class="ch"><button class="tb" id="fav" aria-pressed="false"><svg><use href="#i-b"/></svg><span>Tersimpan (0)</span></button><button class="tb" id="allpj" aria-pressed="false">Buka semua penjelasan</button></div>
+<div class="ch"><button class="tb" id="fav" aria-pressed="false"><svg><use href="#i-b"/></svg><span>Tersimpan (0)</span></button><button class="tb" id="allpj" aria-pressed="false">Buka semua penjelasan</button><button class="tb" id="sumt" aria-pressed="true">Ringkasan</button></div>
 </div></header>
 <div class="wrap"><nav id="nav" aria-label="Daftar BAB"></nav>
-<main><div class="tabs" id="tabs" role="group" aria-label="Bagian dokumen"></div><div class="resume" id="resume" hidden></div><div class="info" id="info" role="status" aria-live="polite"></div><div id="list"></div>
+<main><div class="tabs" id="tabs" role="group" aria-label="Bagian dokumen"></div><div class="tp" id="tp" role="group" aria-label="Filter topik"></div><div class="resume" id="resume" hidden></div><div class="info" id="info" role="status" aria-live="polite"></div><div id="list"></div>
 <button class="tb" id="more" hidden>Tampilkan lebih banyak</button>
 <p class="note">Teks diekstrak dari salinan PDF hasil pindaian (OCR), jadi bisa ada salah ketik. Rujuk PDF resmi untuk kepastian hukum. Ini bukan nasihat hukum.</p></main></div>
 <button class="ib" id="top" hidden aria-label="Kembali ke atas"><svg><use href="#i-d"/></svg></button>
 <noscript><p style="padding:16px;font:16px sans-serif">Halaman ini memerlukan JavaScript untuk menampilkan isi undang-undang.</p></noscript>
 <script src="data.js"></script>
+<script src="extra.js"></script>
 <script src="app.js"></script>
+<script src="fitur-pahami.js"></script>
 <script>APP.start()</script>
 </body></html>
