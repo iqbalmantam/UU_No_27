@@ -180,3 +180,6 @@ fieldset.mode legend{padding:0;font:600 13px var(--sans);margin-bottom:2px}
 .ps.cur{box-shadow:inset 3px 0 var(--ac)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .flash{animation-name:fl}}
 @media(pointer:coarse){a[data-go]{display:inline-block;padding:11px 3px;margin:-11px 0}}
+/* Tautan di dalam konten memakai warna aksen (terbaca di mode terang dan gelap) */
+.card a,.qa a,.bd2 a,.rt a,.gl a,.sum2 a,.info a,.note a,#pv a,.chk a,.milik a{color:var(--ac);text-decoration-thickness:1px;text-underline-offset:2px}
+.card a:hover,.qa a:hover,.bd2 a:hover,.rt a:hover,.gl a:hover,#pv a:hover{color:var(--ink)}

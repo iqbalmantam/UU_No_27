@@ -1,6 +1,6 @@
 /* Service worker: aplikasi bisa dibuka tanpa internet setelah kunjungan pertama.
    Naikkan VERSI setiap kali berkas aplikasi berubah agar cache lama dibuang. */
-const VERSI='uu27-v6';
+const VERSI='uu27-v7';
 const INTI=['./','index.html','styles.css','data.js','extra.js','app.js','fitur-pahami.js','kalkulasi.js','fitur-hr.js','fitur-percaya.js','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(VERSI).then(c=>c.addAll(INTI.map(p=>new Request(p,{cache:'reload'})))).then(()=>self.skipWaiting()))});
