@@ -1,0 +1,144 @@
+{
+ "catatan": "Aturan lama dirujuk dari sumber sekunder (artikel Hukumonline) dan PP 35/2021; cocokkan dengan teks resmi sebelum dipakai untuk keputusan hukum. Hanya butir yang terkonfirmasi sumber yang dimuat.",
+ "rows": [
+  {
+   "t": "Jangka waktu kontrak (PKWT)",
+   "s": "berubah",
+   "lama": "Paling lama 5 tahun, termasuk perpanjangan (PP 35/2021).",
+   "baru": "Paling lama 2 (dua) tahun, dapat diperpanjang 2 (dua) kali, masing-masing paling lama 1 (satu) tahun.",
+   "refs": [
+    "82"
+   ],
+   "src": [
+    [
+     "Ringkasan PP 35/2021 (Hukumonline)",
+     "https://www.hukumonline.com/berita/a/begini-pengaturan-lengkap-pp-pkwt-phk-lt603395220adef/"
+    ],
+    [
+     "Teks PP 35/2021",
+     "https://peraturan.go.id/files3/pp-no-35-tahun-2021_asli.pdf"
+    ]
+   ]
+  },
+  {
+   "t": "Uang kompensasi akhir kontrak",
+   "s": "berubah",
+   "lama": "Masa kerja ÷ 12 × 1 bulan Upah, untuk yang bekerja minimal 1 bulan terus-menerus (Pasal 16 PP 35/2021).",
+   "baru": "Pemberi Kerja wajib memberi uang kompensasi sesuai masa kerja; ketentuan lebih lanjut diatur dalam Peraturan Pemerintah, dan belum ada rumus dalam UU ini.",
+   "refs": [
+    "88"
+   ],
+   "src": [
+    [
+     "Ringkasan PP 35/2021 (Hukumonline)",
+     "https://www.hukumonline.com/berita/a/begini-pengaturan-lengkap-pp-pkwt-phk-lt603395220adef/"
+    ]
+   ]
+  },
+  {
+   "t": "Batas jam lembur",
+   "s": "sama",
+   "lama": "UU 13/2003 semula 3 jam sehari dan 14 jam seminggu; sejak UU Cipta Kerja dan PP 35/2021 menjadi 4 jam sehari dan 18 jam seminggu.",
+   "baru": "Paling lama 4 (empat) jam dalam 1 (satu) Hari dan 18 (delapan belas) jam dalam 1 (satu) Minggu.",
+   "refs": [
+    "116"
+   ],
+   "src": [
+    [
+     "Batas waktu kerja lembur (Hukumonline)",
+     "https://www.hukumonline.com/klinik/a/batas-waktu-kerja-lembur-cl4293/"
+    ]
+   ]
+  },
+  {
+   "t": "Upah lembur hari kerja",
+   "s": "sama",
+   "lama": "Jam pertama 1,5 kali Upah sejam; jam berikutnya 2 kali (Pasal 31 ayat (1) PP 35/2021).",
+   "baru": "Jam pertama 1,5 (satu koma lima) kali Upah sejam; setiap jam berikutnya 2 (dua) kali.",
+   "refs": [
+    "116"
+   ],
+   "src": [
+    [
+     "Batas waktu kerja lembur (Hukumonline)",
+     "https://www.hukumonline.com/klinik/a/batas-waktu-kerja-lembur-cl4293/"
+    ]
+   ]
+  },
+  {
+   "t": "Upah lembur hari istirahat/libur resmi (6 hari kerja)",
+   "s": "sama",
+   "lama": "Jam 1–7: 2 kali; jam 8: 3 kali; jam 9–11: 4 kali (Pasal 31 ayat (2) PP 35/2021).",
+   "baru": "Jam pertama sampai ketujuh 2 (dua) kali; jam kedelapan 3 (tiga) kali; jam kesembilan sampai kesebelas 4 (empat) kali.",
+   "refs": [
+    "125"
+   ],
+   "src": [
+    [
+     "Batas waktu kerja lembur (Hukumonline)",
+     "https://www.hukumonline.com/klinik/a/batas-waktu-kerja-lembur-cl4293/"
+    ]
+   ]
+  },
+  {
+   "t": "Pesangon: perusahaan tutup karena rugi",
+   "s": "berubah",
+   "lama": "Uang pesangon 0,5 kali ketentuan tabel (Pasal 40 ayat (2) PP 35/2021).",
+   "baru": "Uang pesangon 1 (satu) kali ketentuan tabel Pasal 232 ayat (2).",
+   "refs": [
+    "237"
+   ],
+   "src": [
+    [
+     "Ringkasan PP 35/2021 (Hukumonline)",
+     "https://www.hukumonline.com/berita/a/begini-pengaturan-lengkap-pp-pkwt-phk-lt603395220adef/"
+    ]
+   ]
+  },
+  {
+   "t": "Pesangon: keadaan memaksa (force majeure)",
+   "s": "berubah",
+   "lama": "Uang pesangon 0,5 kali ketentuan tabel.",
+   "baru": "Uang pesangon 1 (satu) kali ketentuan tabel Pasal 232 ayat (2).",
+   "refs": [
+    "239"
+   ],
+   "src": [
+    [
+     "Ringkasan PP 35/2021 (Hukumonline)",
+     "https://www.hukumonline.com/berita/a/begini-pengaturan-lengkap-pp-pkwt-phk-lt603395220adef/"
+    ]
+   ]
+  },
+  {
+   "t": "Pesangon: pelanggaran setelah tiga surat peringatan",
+   "s": "berubah",
+   "lama": "Uang pesangon 0,5 kali ketentuan tabel.",
+   "baru": "Uang pesangon 1 (satu) kali ketentuan tabel Pasal 232 ayat (2).",
+   "refs": [
+    "244"
+   ],
+   "src": [
+    [
+     "Ringkasan PP 35/2021 (Hukumonline)",
+     "https://www.hukumonline.com/berita/a/begini-pengaturan-lengkap-pp-pkwt-phk-lt603395220adef/"
+    ]
+   ]
+  },
+  {
+   "t": "Pesangon: memasuki usia pensiun",
+   "s": "berubah",
+   "lama": "Uang pesangon 1,75 kali ketentuan tabel.",
+   "baru": "Uang pesangon 2 (dua) kali ketentuan tabel Pasal 232 ayat (2).",
+   "refs": [
+    "247"
+   ],
+   "src": [
+    [
+     "Ringkasan PP 35/2021 (Hukumonline)",
+     "https://www.hukumonline.com/berita/a/begini-pengaturan-lengkap-pp-pkwt-phk-lt603395220adef/"
+    ]
+   ]
+  }
+ ]
+}

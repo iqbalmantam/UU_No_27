@@ -104,7 +104,27 @@ for(const f of FAQ){
   for(const m of cited)if(!IDX.has(m))warn.push('FAQ menyebut Pasal '+m+' yang tidak ada');
 }
 
-const EXTRA={SUM,TOPICS:TOPICS.map(({id,l})=>({id,l,n:tcount[id]})),TAG,GLOS,SINGKATAN,FAQ,CHK};
+
+/* ---------- Dugaan salah ketik OCR (pola pasti, bukan tebakan kamus) ---------- */
+const OCR={};
+for(const d of D){
+  const t=d.p.join('\n'),m=[];
+  const o=(t.match(/\(/g)||[]).length,c=(t.match(/\)/g)||[]).length;
+  if(o!==c)m.push('tanda kurung tidak seimbang ('+o+' buka, '+c+' tutup)');
+  if(d.p.some(x=>/^l\.\s/.test(x))&&d.p.some(x=>/^[12]\.\s/.test(x)))m.push('butir “l.” kemungkinan angka 1');
+  if(m.length)OCR[d.n]=m;
+}
+const VER=JSON.parse(rd('data/verifikasi.json')).pasal;
+for(const n of Object.keys(VER))if(!IDX.has(n))warn.push('verifikasi merujuk pasal tak ada: '+n);
+/* ---------- Perbandingan: angka versi baru harus ada di teks pasal rujukan ---------- */
+const BAND=JSON.parse(rd('data/perbandingan.json'));
+for(const r of BAND.rows){
+  const src=r.refs.map(n=>IDX.get(n)?IDX.get(n).p.join(' '):(warn.push('perbandingan rujukan tak ada: '+n),'')).join(' ');
+  const have=new Set(src.match(/\d+(?:[.,]\d+)?/g)||[]);
+  for(const x of r.baru.match(/\d+(?:[.,]\d+)?/g)||[])if(!have.has(x)&&!r.refs.includes(x)&&x!=='232'&&x!=='2')warn.push('perbandingan "'+r.t+'": angka '+x+' tidak ada di pasal rujukan');
+}
+
+const EXTRA={OCR,VER,BAND,SUM,TOPICS:TOPICS.map(({id,l})=>({id,l,n:tcount[id]})),TAG,GLOS,SINGKATAN,FAQ,CHK};
 fs.writeFileSync(path.join(root,'extra.js'),'/* Dihasilkan oleh tools/build-extra.mjs — jangan diedit langsung. */\nconst EXTRA='+JSON.stringify(EXTRA)+';\n');
-console.log({ringkasan:Object.keys(SUM).length,glosarium:GLOS.length,checklist:CHK.length,faq:FAQ.length,topik:tcount,tanpaTopik:none.length,ukuranKB:Math.round(fs.statSync(path.join(root,'extra.js')).size/1024)});
+console.log({ocr:Object.keys(OCR),diverifikasi:Object.keys(VER).length,perbandingan:BAND.rows.length,ringkasan:Object.keys(SUM).length,glosarium:GLOS.length,checklist:CHK.length,faq:FAQ.length,topik:tcount,tanpaTopik:none.length,ukuranKB:Math.round(fs.statSync(path.join(root,'extra.js')).size/1024)});
 if(warn.length){console.log('\nPERINGATAN ('+warn.length+'):');warn.forEach(w=>console.log(' -',w));process.exitCode=1}

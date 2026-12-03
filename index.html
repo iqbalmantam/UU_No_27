@@ -6,6 +6,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Lato:wght@400;700&display=swap">
 <link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14213d">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 </head><body>
 <a class="skip" href="#list">Lewati ke isi undang-undang</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -39,5 +43,6 @@
 <script src="fitur-pahami.js"></script>
 <script src="kalkulasi.js"></script>
 <script src="fitur-hr.js"></script>
-<script>APP.start()</script>
+<script src="fitur-percaya.js"></script>
+<script>APP.start();if("serviceWorker"in navigator&&(location.protocol==="https:"||location.hostname==="localhost"||location.hostname==="127.0.0.1"))addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
 </body></html>
