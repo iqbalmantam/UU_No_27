@@ -185,7 +185,7 @@ let tabBtns=[];
 function buildTabs(){
   $('#tabs').innerHTML=Object.keys(VIEWS).map(k=>'<button data-tab="'+k+'"'+(VIEWS[k].kind==='tool'?' class="tl"':'')+'>'+esc(VIEWS[k].label())+'</button>').join('');
   tabBtns=[...$('#tabs').children]}
-function markTabs(){tabBtns.forEach(b=>b.setAttribute('aria-current',b.dataset.tab===view?'page':'false'))}
+function markTabs(){tabBtns.forEach(b=>{const on=b.dataset.tab===view;b.setAttribute('aria-current',on?'page':'false');if(on&&b.scrollIntoView&&b.parentNode.scrollWidth>b.parentNode.clientWidth)b.parentNode.scrollTo({left:b.offsetLeft-24,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})}
 
 function setView(v,opt){
   if(!VIEWS[v])v='pasal';

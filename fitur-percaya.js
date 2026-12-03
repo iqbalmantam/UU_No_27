@@ -35,4 +35,11 @@ VIEWS.banding={label:()=>'Perbandingan',kind:'tool',search:true,
       '<div class="cols"><div><h3>Aturan sebelumnya</h3><p>'+APP.hl(r.lama,1)+'</p></div>'+
       '<div><h3>UU No. 27/2026 '+r.refs.map(n=>'<a href="#pasal-'+n+'" data-go="'+n+'">Pasal '+n+'</a>').join(', ')+'</h3><p>'+APP.hl(r.baru,1)+'</p></div></div>'+
       '<p class="srcs">Sumber aturan lama: '+r.src.map(s=>'<a href="'+esc(s[1])+'" target="_blank" rel="noopener noreferrer">'+esc(s[0])+'</a>').join(' · ')+'</p></article>').join('')}};
+
+/* Urutan tab: yang paling sering dipakai di depan; dokumen pendamping di belakang. */
+const ORDER=['pasal','tanya','kalkulator','checklist','banding','glosarium','milik','pembukaan','umum','pengesahan'];
+const keep={};ORDER.forEach(k=>{if(VIEWS[k]){keep[k]=VIEWS[k];delete VIEWS[k]}});
+Object.keys(VIEWS).forEach(k=>{keep[k]=VIEWS[k];delete VIEWS[k]});
+Object.assign(VIEWS,keep);
+VIEWS.pasal.label=()=>'Pasal';VIEWS.checklist.label=()=>'Checklist';
 })();
