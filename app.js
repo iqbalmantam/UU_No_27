@@ -282,7 +282,7 @@ addEventListener('scroll',()=>{
 $('#top').onclick=()=>scrollTo({top:0});$('#top svg').style.transform='rotate(180deg)';
 
 /* ---------- Mulai ---------- */
-const APP={VIEWS,HK,ST,esc,escRe,go,render,setView,buildTabs,hl,link,item,IDX,POS,D,matchH,get view(){return view},get terms(){return terms},
+const APP={VIEWS,HK,ST,esc,escRe,go,render,setView,buildTabs,hl,link,item,IDX,POS,D,matchH,get view(){return view},get terms(){return terms},get favs(){return favs},upChips,
   start(){
     buildTabs();
     const first=!location.hash||location.hash==='#';

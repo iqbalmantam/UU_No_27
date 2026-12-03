@@ -52,6 +52,7 @@ dlg.addEventListener('click',e=>{
   if(e.target.closest('[data-pvback]')){stack.pop();showPv(stack.pop(),true);return}
   const o=e.target.closest('[data-pvopen]');if(o){dlg.close();go(o.dataset.pvopen)}});
 dlg.addEventListener('close',()=>{stack=[]});
+addEventListener('hashchange',()=>{if(dlg.open)dlg.close()});
 
 /* ---------- Tanya Jawab ---------- */
 VIEWS.tanya={label:()=>'Tanya Jawab',kind:'tool',search:true,
